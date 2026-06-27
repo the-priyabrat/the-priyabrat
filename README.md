@@ -14,9 +14,10 @@ Java Full Stack Developer | Spring Boot | Angular | Microservices
 
 - 💼 Java Full Stack Developer with **2+ years of experience**
 - 🚀 Experienced in building scalable enterprise applications
-- 🌱 Currently exploring **Cloud, Kubernetes, and System Design**
+- 🌱 Currently exploring **Cloud and System Design**
+- 🛅 Authentication and Authorization using JWT, Auth 2.0
 - 💬 Ask me about Java, Spring Boot, Angular, Kafka, Docker, REST APIs
-- 📫 Reach me: your-email@example.com
+- 📫 Reach me: priyabrataswain1338@gmail.com
 
 ---
 
@@ -41,57 +42,6 @@ Java Full Stack Developer | Spring Boot | Angular | Microservices
 ### DevOps
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-
----
-
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
-
----
-
-## 🔥 GitHub Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight)
-
----
-
-## 🚀 Featured Projects
-
-⭐ Enterprise Employee Management System
-
-- Spring Boot
-- Angular
-- JWT Authentication
-- Docker
-
-⭐ E-Commerce Backend
-
-- Spring Boot
-- PostgreSQL
-- Kafka
-- REST API
-
-⭐ Inventory Management System
-
-- Java
-- Spring Boot
-- MySQL
-- Angular
-
----
-
-## 🌐 Connect with Me
-
-LinkedIn
-
-Portfolio
-
-Email
-
----
 
 <p align="center">
 ⭐ Thanks for visiting my profile! ⭐
